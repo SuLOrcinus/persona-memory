@@ -1,0 +1,22 @@
+{
+  "name": "@local/dsh-persona-memory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Persona-incubating memory for DeepSeek Harness: SQLite canonical store, immutable raw archive, typed associative edges, citation-validated nightly consolidation, self-cognition projections.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "schema.sql",
+    "cordis.patch.yml",
+    "locale/*.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

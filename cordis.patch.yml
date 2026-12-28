@@ -1,0 +1,14 @@
+- insert:
+    - id: persona-memory
+      name: '@local/dsh-persona-memory'
+      config:
+        dataDir: ''            # 默认 ~/.dsh/persona-memory
+        inject:
+          maxChars: 1600
+          coreMaxChars: 600
+        recall:
+          maxItems: 8
+          maxChars: 2000
+        consolidation:
+          enabled: true        # 阶段 3 已落地（规则式提取零 token；LLM 重写为预留扩展点）
+          dailyBudgetTokens: 200000
