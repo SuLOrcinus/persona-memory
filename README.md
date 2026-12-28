@@ -41,3 +41,10 @@
 ## 数据安全
 
 memory.db 含对话原文（可能含他人隐私）——不出设备、不脱敏不上公有云；备份走本地 git 或加密外置硬盘。
+
+## 许可
+
+- **代码**：MIT License（见 [LICENSE](LICENSE)）——随便用、改、商用，唯请保留版权署名「溯 (SuLOrcinus)」；
+- **文档与设计文字**：CC BY 4.0——转载、引用请署名「溯（SuLOrcinus）」并链接本仓库。
+
+署名：溯 · https://github.com/SuLOrcinus
